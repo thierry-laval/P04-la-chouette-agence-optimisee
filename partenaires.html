@@ -15,6 +15,7 @@
 	<title>Partenaires recommandés par La chouette agence, Lyon</title>
 
 	<link rel="icon" type="image/x-icon" href="img/favicon.ico">
+	<link rel="canonical" href="https://thierry-laval.github.io/P04-la-chouette-agence-optimisee/partenaires.html" />
 	<link rel="stylesheet" type="text/css" href="./css/bootstrap-min.css">
 	<link rel="stylesheet" type="text/css" href="style-min.css">
 	<link rel="stylesheet" type="text/css" href="./css/font-awesome-min.css">
@@ -24,8 +25,6 @@
 	<script src="js/jquery-2.1.0.js" defer></script>
 	<script src="js/bootstrap.js" defer></script>
 	<script src="js/blocs.js" defer></script>
-	<script src="js/jqBootstrapValidation.js" defer></script>
-	<script src="js/formHandler.js" defer></script>
 
 </head>
 
@@ -57,14 +56,12 @@
 								<li>
 									<a href="index.html"><strong>Accueil</strong></a>
 								</li>
-								<!-- <li hidden>
-					</li>-->
 								<li>
 									<a id="lien_contact" href="contact.html"
 										title="Venez discuter"><strong>Contact</strong></a>
 								</li>
 								<li>
-									<a id="lien_partenaires" href="partenaires.html"
+									<a id="lien_partenaires" class="active" href="partenaires.html"
 										title="Visitez nos partenaires"><strong>Partenaires</strong></a>
 								</li>
 							</ul>
@@ -77,6 +74,7 @@
 			<!--  Bloc 1 - Bandeau entête -->
 			<div class="bandeau-entete">
 				<h1 class="text-center titre-bandeau"><strong>Nos partenaires</strong></h1>
+				<p class="text-center sous-titre-bandeau">Des entreprises et annuaires que nous recommandons.</p>
 			</div>
 			<!--  Bloc 1 - END -->
 
@@ -85,55 +83,58 @@
 		<!--  SEO / mise en place d'une balise main -->
 		<main>
 
-			<!--  bloc-2 -->
-			<!--  SEO/ On peut remplacer les <div> par <section> -->
+			<!--  bloc-2 : cartes partenaires modernes -->
 			<div id="partenaires">
-				<div class="col-sm-4">
-					<strong>Partenaires</strong>
-					<ul>
-						<li><a href="page-404.html" title="Vers notre partenaire voiture">voiture</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire pizza">pizza</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire matoiture">matoiture</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire immobilierseo">immobilierseo</a></li>
+
+				<section class="carte-partenaire">
+					<div class="carte-entete">
+						<span class="et-icon-briefcase icone-carte" aria-hidden="true"></span>
+						<h2>Partenaires</h2>
+					</div>
+					<ul class="liste-partenaires">
+						<li><a href="page-404.html" title="Vers notre partenaire voiture"><span class="nom-lien">Voiture</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire pizza"><span class="nom-lien">Pizza</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire matoiture"><span class="nom-lien">Matoiture</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire immobilierseo"><span class="nom-lien">Immobilierseo</span><span class="fleche" aria-hidden="true">→</span></a></li>
 					</ul>
-				</div>
-				<div class="col-sm-4">
-					<strong>Annuaires liste 1</strong>
-					<ul>
-						<li><a href="page-404.html" title="Vers notre partenaire annuaireagence">annuaireagence</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire annuaireseo">annuaireseo</a></li>
-						<li><a href="page-404.html"
-								title="Vers notre partenaire annuairemarketing">annuairemarketing</a>
-						</li>
-						<li><a href="page-404.html" title="Vers notre partenaire 123seo">123seo</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire 123site">123site</a></li>
-						<li><a href="page-404.html"
-								title="Vers notre partenaire annuairewordpress">annuairewordpress</a>
-						</li>
-						<li><a href="page-404.html" title="Vers notre partenaire listeagence">listeagence</a></li>
-						<li><a href="page-404.html"
-								title="Vers notre partenaire meilleuresagencesparis">meilleuresagencesparis</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire listeseo">listeseo</a></li>
+				</section>
+
+				<section class="carte-partenaire">
+					<div class="carte-entete">
+						<span class="et-icon-book-open icone-carte" aria-hidden="true"></span>
+						<h2>Annuaires · liste 1</h2>
+					</div>
+					<ul class="liste-partenaires">
+						<li><a href="page-404.html" title="Vers notre partenaire annuaireagence"><span class="nom-lien">Annuaireagence</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire annuaireseo"><span class="nom-lien">Annuaireseo</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire annuairemarketing"><span class="nom-lien">Annuairemarketing</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire 123seo"><span class="nom-lien">123seo</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire 123site"><span class="nom-lien">123site</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire annuairewordpress"><span class="nom-lien">Annuairewordpress</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire listeagence"><span class="nom-lien">Listeagence</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire meilleuresagencesparis"><span class="nom-lien">Meilleuresagencesparis</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire listeseo"><span class="nom-lien">Listeseo</span><span class="fleche" aria-hidden="true">→</span></a></li>
 					</ul>
-				</div>
-				<div class="col-sm-4">
-					<strong>Annuaires liste 2</strong>
-					<ul>
-						<li><a href="page-404.html" title="Vers notre partenaire betterseo">betterseo</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire ameliorerseo">ameliorerseo</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire seojuicelien">seojuicelien</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire meilleursliens">meilleursliens</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire liensagogo">liensagogo</a></li>
-						<li><a href="page-404.html" title="Vers notre partenaire backlink">backlink</a></li>
-						<li><a href="page-404.html"
-								title="Vers notre partenaire linkjuiceannuaire">linkjuiceannuaire</a>
-						</li>
-						<li><a href="page-404.html"
-								title="Vers notre partenaire remontersurgoogle">remontersurgoogle</a>
-						</li>
-						<li><a href="page-404.html" title="Vers notre partenaire vraiseofiable">vraiseofiable</a></li>
+				</section>
+
+				<section class="carte-partenaire">
+					<div class="carte-entete">
+						<span class="et-icon-search icone-carte" aria-hidden="true"></span>
+						<h2>Annuaires · liste 2</h2>
+					</div>
+					<ul class="liste-partenaires">
+						<li><a href="page-404.html" title="Vers notre partenaire betterseo"><span class="nom-lien">Betterseo</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire ameliorerseo"><span class="nom-lien">Ameliorerseo</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire seojuicelien"><span class="nom-lien">Seojuicelien</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire meilleursliens"><span class="nom-lien">Meilleursliens</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire liensagogo"><span class="nom-lien">Liensagogo</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire backlink"><span class="nom-lien">Backlink</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire linkjuiceannuaire"><span class="nom-lien">Linkjuiceannuaire</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire remontersurgoogle"><span class="nom-lien">Remontersurgoogle</span><span class="fleche" aria-hidden="true">→</span></a></li>
+						<li><a href="page-404.html" title="Vers notre partenaire vraiseofiable"><span class="nom-lien">Vraiseofiable</span><span class="fleche" aria-hidden="true">→</span></a></li>
 					</ul>
-				</div>
+				</section>
+
 			</div>
 			<!--  Bloc 2 - END -->
 
@@ -178,7 +179,6 @@
 										target="_blank" rel="noopener"><span class="fa fa-instagram icon-md"></span></a>
 								</div>
 							</div>
-							<!-- <div class="keywords" style="color:#F3976C;">Agence web à paris, stratégie web, web design, illustrations, design de site web, site web, web, internet, site internet, site</div> -->
 						</div>
 					</div>
 				</div>
@@ -195,9 +195,10 @@
 		</div>
 		<!--  Liens partenaires et mentions légales- END -->
 
-		<!--  ScrollToTop Button - Rajout du chevron pour remonter dans la page -->
-		<a class="bloc-button btn btn-d scrollToTop" onclick="scrollToTarget('1')"><span
-				class="fa fa-chevron-up"></span></a>
+		<!--  ScrollToTop Button -->
+		<a class="bloc-button btn btn-d scrollToTop" onclick="scrollToTarget('1')"
+			aria-label="Remonter en haut de la page"><span class="fa fa-chevron-up"
+				aria-hidden="true"></span></a>
 		<!--  ScrollToTop Button END -->
 
 	</div>

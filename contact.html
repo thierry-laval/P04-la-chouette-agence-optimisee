@@ -11,15 +11,18 @@
 	<meta name="robots" content="all" />
 	<meta name="keywords"
 		content="page de contact, agence de design a lyon, site internet, communication digitale, conception web, supports web">
-	<meta name="description" content="Page de contact">
+	<meta name="description"
+		content="Contactez La chouette agence, entreprise de webdesign à Lyon, pour parler de votre projet web : formulaire, email et adresse.">
 
 	<title>Parlons web design - La chouette agence à Lyon</title>
 
 	<link rel="icon" type="image/x-icon" href="img/favicon.ico">
+	<link rel="canonical" href="https://thierry-laval.github.io/P04-la-chouette-agence-optimisee/contact.html" />
 	<link rel="stylesheet" type="text/css" href="css/bootstrap-min.css">
 	<link rel="stylesheet" type="text/css" href="style-min.css">
 	<link rel="stylesheet" type="text/css" href="css/font-awesome-min.css">
 	<link rel="stylesheet" type="text/css" href="css/et-line-min.css">
+	<link rel="stylesheet" type="text/css" href="css/partenaires-min.css">
 
 	<script src="js/jquery-2.1.0.js" defer></script>
 	<script src="js/bootstrap.js" defer></script>
@@ -69,10 +72,8 @@
 								<li>
 									<a href="index.html" title="Notre page d'accueil"><strong>Accueil</strong></a>
 								</li>
-								<!-- <li hidden>
-					</li>-->
 								<li>
-									<a id="lien_contact" href="contact.html"
+									<a id="lien_contact" class="active" href="contact.html"
 										title="Venez discuter"><strong>Contact</strong></a>
 								</li>
 								<li>
@@ -87,21 +88,14 @@
 			<!--  bloc-0 END -->
 
 			<!--  bloc-6 Pour promouvoir le contact -->
-			<div class="bloc bg-dots-bg bg-repeat bgc-parlons-web d-bloc bloc-bg-texture texture-paper" id="bloc-6">
-				<!-- bgc-atomic-tangerine-->
-				<div class="container bloc-lg">
-					<div class="row">
-						<div class="col-sm-12">
-							<h1 class="text-center hero-bloc-text tc-white">
-								<strong>Parlons web design !</strong>
-							</h1>
-							<p class="text-center mg-lg tc-white tight-width-whitespace">
-								<strong>Nous sommes ravis que vous souhaitiez collaborer avec notre agence.</strong><br>
-								<strong>Parlez-nous de votre projet en complétant le formulaire ci-dessous.</strong>
-							</p>
-						</div>
-					</div>
-				</div>
+			<div class="bandeau-entete" id="bloc-6">
+				<h1 class="titre-bandeau">
+					<strong>Parlons web design !</strong>
+				</h1>
+				<p class="sous-titre-bandeau">
+					Nous sommes ravis que vous souhaitiez collaborer avec notre agence.<br>
+					Parlez-nous de votre projet en complétant le formulaire ci-dessous.
+				</p>
 			</div>
 			<!--  bloc-6 END -->
 		</header>
@@ -152,7 +146,7 @@
 							<iframe
 								src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2783.0829506555237!2d4.827978615083266!3d45.76952782103964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47f4eb020f3664e9%3A0x13e3d71752922c1f!2s2%20Place%20Sathonay%2C%2069001%20Lyon!5e0!3m2!1sfr!2sfr!4v1586441580462!5m2!1sfr!2sfr"
 								width="300" height="300" style="border:0;" allowfullscreen="" aria-hidden="false"
-								tabindex="0"></iframe>
+								tabindex="0" title="Carte de localisation de l'agence à Lyon"></iframe>
 						</div>
 					</div>
 				</div>
@@ -207,18 +201,19 @@
 
 		<!--  Liens partenaires et mentions légales -->
 		<div class="partenaires-legales">
-			<div class="btn-partenaires  texture-paper"><a href="partenaires.html"
+			<div class="btn-partenaires"><a href="partenaires.html"
 					title="Visitez nos partenaires"><strong>Lien partenaires</strong></a>
 			</div>
-			<div class="btn-legales  texture-paper"><a href="mentions-legales.html"
+			<div class="btn-legales"><a href="mentions-legales.html"
 					title="Veuillez lire nos mentions légales"><strong>Mentions
 						légales</strong></a></div>
 		</div>
 		<!--  Liens partenaires et mentions légales- END -->
 
 		<!--  ScrollToTop Button -->
-		<a class="bloc-button btn btn-d scrollToTop" onclick="scrollToTarget('1')"><span
-				class="fa fa-chevron-up"></span></a>
+		<a class="bloc-button btn btn-d scrollToTop" onclick="scrollToTarget('1')"
+			aria-label="Remonter en haut de la page"><span class="fa fa-chevron-up"
+				aria-hidden="true"></span></a>
 		<!--  ScrollToTop Button END -->
 
 	</div>
